@@ -184,6 +184,34 @@ you to write a *How-to Guide(s)* for the feature(s) that you developed.
 As a reference you may want to have a look at one of the existing guides:
 [build LIME yourself].
 
+---
+
+**Personal details**
+1. full name
+1. email address
+1. internet communicators IDs
+1. GitHub ID
+1. mother tongue
+1. country from which you will be working (inc. time zone)
+1. university name, course details & graduation date
+1. number of submitted GSoC applications and the priority this proposal
+
+**Questions to answer in your proposal**
+- Are you proposing your own project or applying for an existing one?
+- Why do you want to work with us and why did you choose this particular project?
+- How does the project relate to your self and professional development goals, and fit into your education and career plans?
+- Are you regularly contributing to open source (indicate projects)?
+- Have you participated in GSoC before; what was the organisation/project, the results and where to find them?
+- What is your background in Artificial Intelligence, Machine Learning, algorithmic Fairness/Accountability/Transparency and Python programming (or any other relevant skills and experience)?
+- Have you opened an issue or submitted a pull request for FAT Forensics (provide GitHub links)?
+- Do you plan holidays or have any commitments over the summer?
+
+In your proposal present the **details** of your project supported by an outline of the envisaged **timeline/work plan** for **each week** of the GSoC programme.
+
+> **Note**
+>
+> We will prioritise students who engaged with our organisation, e.g., submitted pull requests, proposed improvements, identified bugs or opened issues. We will also give preference to applicants who will benefit the most from working with us.
+
 [Development Roadmap]: https://fat-forensics.org/roadmap.html
 [issues]: https://github.com/fat-forensics/fat-forensics/issues
 [pull requests]: https://github.com/fat-forensics/fat-forensics/pulls
